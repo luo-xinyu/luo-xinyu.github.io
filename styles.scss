@@ -80,3 +80,8 @@ strong a {
 strong a:hover {
   color: $link-color;
 }
+
+// Leave breathing room between listing thumbnails and separators.
+.quarto-listing-default .quarto-post {
+  padding-bottom: 0.75rem;
+}
