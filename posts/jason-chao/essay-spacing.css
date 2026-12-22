@@ -1,0 +1,8 @@
+/* Chinese essay spacing, scoped to this post. */
+main#quarto-document-content, main.article {width:100%;max-width:730px;font-size:18px;line-height:1.95;overflow-wrap:break-word;}
+main#quarto-document-content > p, main#quarto-document-content section > p, main.article > p {margin-top:0;margin-bottom:1.35em;line-height:1.95;}
+main#quarto-document-content h2, main.article h2 {margin-top:2.1em;margin-bottom:.9em;line-height:1.4;color:#394b53;padding-bottom:.35em;border-bottom:1px solid #dee2e6;}
+.birthday-cake-ending {margin:2.7rem auto 3rem;width:100%;max-width:360px;text-align:center;}
+.birthday-cake-ending p,.birthday-cake-ending figure {margin:0;}
+.birthday-cake-ending img {display:block;width:100%;height:auto;margin:0 auto;}
+@media(max-width:600px){main#quarto-document-content,main.article{font-size:17px}.birthday-cake-ending{max-width:300px}}
